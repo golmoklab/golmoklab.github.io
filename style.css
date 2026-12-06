@@ -1,0 +1,71 @@
+/* 外部フォント・解析スクリプトは読み込まない(外部送信をしないため) */
+:root {
+  --bg: #F6F2EB;
+  --surface: #FFFCF7;
+  --text: #23201E;
+  --muted: #6E655E;
+  --accent: #C48B71;
+  --hairline: rgba(184, 155, 94, 0.4);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+  font-size: 16px;
+  line-height: 1.85;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+header.site {
+  border-bottom: 1px solid var(--hairline);
+  padding-bottom: 16px;
+  margin-bottom: 32px;
+}
+header.site a { color: var(--accent); text-decoration: none; font-size: 14px; }
+h1 { font-size: 26px; line-height: 1.5; margin: 0 0 8px; }
+h2 {
+  font-size: 18px;
+  margin: 40px 0 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline);
+}
+h3 { font-size: 16px; margin: 24px 0 8px; }
+p, li { margin: 0 0 10px; }
+ol, ul { padding-left: 1.5em; }
+.meta { color: var(--muted); font-size: 14px; }
+.note {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 16px 0;
+}
+.table-wrap { overflow-x: auto; margin: 12px 0 16px; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; line-height: 1.7; background: var(--surface); }
+th, td { border: 1px solid var(--hairline); padding: 8px 10px; vertical-align: top; text-align: left; }
+th { font-weight: 600; white-space: nowrap; }
+a { color: var(--accent); }
+footer {
+  margin-top: 56px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline);
+  color: var(--muted);
+  font-size: 13px;
+}
+.links { list-style: none; padding: 0; }
+.links li { margin: 0 0 12px; }
+.links a {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 14px 18px;
+  text-decoration: none;
+  color: var(--text);
+}
