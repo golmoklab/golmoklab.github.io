@@ -50,7 +50,13 @@ ol, ul { padding-left: 1.5em; }
 table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14px; line-height: 1.7; background: var(--surface); }
 th, td { border: 1px solid var(--hairline); padding: 8px 10px; vertical-align: top; text-align: left; }
 th { font-weight: 600; white-space: nowrap; }
-a { color: var(--accent); }
+a, header.site a { color: var(--text); text-underline-offset: .2em; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+nav a, header.site nav a { display: inline-block; padding: 10px 4px; text-decoration: underline; }
+nav [aria-current] { font-weight: bold; text-decoration: none; }
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+:lang(en) { overflow-wrap: anywhere; }
+th[scope="row"] { white-space: normal; }
 footer {
   margin-top: 56px;
   padding-top: 16px;
